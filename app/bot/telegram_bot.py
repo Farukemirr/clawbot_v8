@@ -20,6 +20,7 @@ logger = logging.getLogger(__name__)
 
 # --- simple global rate limit (dakikada 30 istek)
 REQUESTS = deque(maxlen=30)
+
 def can_call():
     now = time.time()
     REQUESTS.append(now)
@@ -30,6 +31,7 @@ def can_call():
 # --- user cooldown (aynı mesaj 10 sn içinde işlenmez)
 USER_CACHE = defaultdict(lambda: ("", 0))
 COOLDOWN = 10
+
 
 async def handle_text(update: Update, context: ContextTypes.DEFAULT_TYPE):
     if not can_call():
@@ -50,9 +52,11 @@ async def handle_text(update: Update, context: ContextTypes.DEFAULT_TYPE):
 
     await update.message.reply_text(result[:4000])
 
+
 async def cmd_status(update: Update, context: ContextTypes.DEFAULT_TYPE):
     result = await route_intent("SYSTEM_STATUS", "")
     await update.message.reply_text(result)
+
 
 async def run_bot():
     app = (
@@ -67,7 +71,8 @@ async def run_bot():
     app.add_handler(MessageHandler(filters.TEXT & ~filters.COMMAND, handle_text))
 
     logger.info("🤖 Autonomous Engineer aktif.")
-        await app.initialize()
-        await app.start()
-        await app.updater.start_polling()
-  
+
+    # ✅ DOĞRU INDENT
+    await app.initialize()
+    await app.start()
+    await app.updater.start_polling()
