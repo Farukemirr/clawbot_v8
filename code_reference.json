@@ -1,0 +1,653 @@
+{
+  "app/config.py": [],
+  "app/main.py": [
+    {
+      "type": "function",
+      "name": "check_llm"
+    },
+    {
+      "type": "function",
+      "name": "start_api"
+    },
+    {
+      "type": "function",
+      "name": "background_evolution"
+    },
+    {
+      "type": "function",
+      "name": "main"
+    }
+  ],
+  "app/storage/database.py": [],
+  "app/storage/logger.py": [],
+  "app/core/multi_agent_router.py": [
+    {
+      "type": "function",
+      "name": "planner_agent"
+    },
+    {
+      "type": "function",
+      "name": "engineer_agent"
+    },
+    {
+      "type": "function",
+      "name": "reviewer_agent"
+    }
+  ],
+  "app/core/reflection_engine.py": [
+    {
+      "type": "function",
+      "name": "reflect_on_patch"
+    }
+  ],
+  "app/core/rag_indexer.py": [
+    {
+      "type": "function",
+      "name": "index_project_files"
+    }
+  ],
+  "app/core/recursive_agent.py": [
+    {
+      "type": "function",
+      "name": "recursive_improve"
+    }
+  ],
+  "app/core/rag_memory.py": [
+    {
+      "type": "function",
+      "name": "embed"
+    },
+    {
+      "type": "function",
+      "name": "add_memory"
+    },
+    {
+      "type": "function",
+      "name": "retrieve_context"
+    }
+  ],
+  "app/core/code_reference.py": [
+    {
+      "type": "function",
+      "name": "scan_file"
+    },
+    {
+      "type": "function",
+      "name": "build_reference_index"
+    },
+    {
+      "type": "function",
+      "name": "get_reference"
+    }
+  ],
+  "app/core/structural_diff.py": [
+    {
+      "type": "class",
+      "name": "StructuralDiff"
+    },
+    {
+      "type": "function",
+      "name": "compare"
+    },
+    {
+      "type": "function",
+      "name": "_similarity"
+    }
+  ],
+  "app/core/github_tool.py": [
+    {
+      "type": "function",
+      "name": "analyze_github_repo"
+    }
+  ],
+  "app/core/quality_engine.py": [
+    {
+      "type": "function",
+      "name": "run_coverage"
+    },
+    {
+      "type": "function",
+      "name": "run_complexity"
+    },
+    {
+      "type": "function",
+      "name": "run_lint"
+    }
+  ],
+  "app/core/semantic_index.py": [],
+  "app/core/ast_engine.py": [
+    {
+      "type": "class",
+      "name": "ASTAnalyzer"
+    },
+    {
+      "type": "function",
+      "name": "__init__"
+    },
+    {
+      "type": "function",
+      "name": "analyze"
+    },
+    {
+      "type": "function",
+      "name": "_analyze_file"
+    }
+  ],
+  "app/core/scoring_engine.py": [
+    {
+      "type": "class",
+      "name": "PatchScorer"
+    },
+    {
+      "type": "function",
+      "name": "score"
+    }
+  ],
+  "app/core/kill_switch.py": [],
+  "app/core/continuous_engineer.py": [
+    {
+      "type": "function",
+      "name": "continuous_improvement_loop"
+    }
+  ],
+  "app/core/guard.py": [],
+  "app/core/dependency_graph.py": [
+    {
+      "type": "class",
+      "name": "DependencyGraph"
+    },
+    {
+      "type": "function",
+      "name": "__init__"
+    },
+    {
+      "type": "function",
+      "name": "build"
+    },
+    {
+      "type": "function",
+      "name": "detect_cycles"
+    }
+  ],
+  "app/core/chat_engine.py": [
+    {
+      "type": "function",
+      "name": "respond"
+    }
+  ],
+  "app/core/policy_engine.py": [
+    {
+      "type": "function",
+      "name": "allowed_path"
+    }
+  ],
+  "app/core/canary.py": [
+    {
+      "type": "class",
+      "name": "CanaryManager"
+    },
+    {
+      "type": "function",
+      "name": "set_ratio"
+    },
+    {
+      "type": "function",
+      "name": "get_ratio"
+    }
+  ],
+  "app/core/latency_monitor.py": [
+    {
+      "type": "function",
+      "name": "monitor_loop"
+    },
+    {
+      "type": "function",
+      "name": "start_monitor"
+    }
+  ],
+  "app/core/test_engine.py": [
+    {
+      "type": "function",
+      "name": "generate_tests"
+    },
+    {
+      "type": "function",
+      "name": "run_tests"
+    }
+  ],
+  "app/core/autonomous_engineer.py": [
+    {
+      "type": "function",
+      "name": "analyze_local_project"
+    },
+    {
+      "type": "function",
+      "name": "run_ast_analysis"
+    },
+    {
+      "type": "function",
+      "name": "build_dependency_graph"
+    },
+    {
+      "type": "function",
+      "name": "generate_patch"
+    },
+    {
+      "type": "function",
+      "name": "backup_project"
+    },
+    {
+      "type": "function",
+      "name": "rollback"
+    },
+    {
+      "type": "function",
+      "name": "run_subprocess"
+    },
+    {
+      "type": "function",
+      "name": "dry_run_patch"
+    },
+    {
+      "type": "function",
+      "name": "apply_patch"
+    },
+    {
+      "type": "function",
+      "name": "syntax_check"
+    },
+    {
+      "type": "function",
+      "name": "autonomous_improve_cycle"
+    }
+  ],
+  "app/core/workflow_engine.py": [
+    {
+      "type": "function",
+      "name": "sample_workflow"
+    }
+  ],
+  "app/core/agent_engine.py": [
+    {
+      "type": "function",
+      "name": "extract_github_link"
+    },
+    {
+      "type": "function",
+      "name": "autonomous_decision"
+    }
+  ],
+  "app/core/state.py": [
+    {
+      "type": "class",
+      "name": "State"
+    },
+    {
+      "type": "function",
+      "name": "set_env"
+    },
+    {
+      "type": "function",
+      "name": "get_env"
+    },
+    {
+      "type": "function",
+      "name": "set_status"
+    },
+    {
+      "type": "function",
+      "name": "get_status"
+    },
+    {
+      "type": "function",
+      "name": "enable_merge"
+    },
+    {
+      "type": "function",
+      "name": "disable_merge"
+    },
+    {
+      "type": "function",
+      "name": "is_merge_enabled"
+    },
+    {
+      "type": "function",
+      "name": "set_canary_ratio"
+    },
+    {
+      "type": "function",
+      "name": "get_canary_ratio"
+    },
+    {
+      "type": "function",
+      "name": "increment_recursion"
+    },
+    {
+      "type": "function",
+      "name": "reset_recursion"
+    },
+    {
+      "type": "function",
+      "name": "can_recurse"
+    },
+    {
+      "type": "function",
+      "name": "update_latency"
+    },
+    {
+      "type": "function",
+      "name": "get_latency"
+    },
+    {
+      "type": "function",
+      "name": "activate_kill_switch"
+    },
+    {
+      "type": "function",
+      "name": "deactivate_kill_switch"
+    },
+    {
+      "type": "function",
+      "name": "is_killed"
+    },
+    {
+      "type": "function",
+      "name": "system_info"
+    }
+  ],
+  "app/core/self_modify.py": [
+    {
+      "type": "function",
+      "name": "apply_patch"
+    }
+  ],
+  "app/core/executor.py": [
+    {
+      "type": "function",
+      "name": "run_command"
+    }
+  ],
+  "app/core/tool_registry.py": [
+    {
+      "type": "function",
+      "name": "execute_tool"
+    }
+  ],
+  "app/core/rollback.py": [
+    {
+      "type": "function",
+      "name": "rollback"
+    }
+  ],
+  "app/memory/system_state.py": [
+    {
+      "type": "function",
+      "name": "get_state_summary"
+    }
+  ],
+  "app/governance/risk_scorer.py": [
+    {
+      "type": "function",
+      "name": "compute_risk"
+    }
+  ],
+  "app/engine/coder_agent.py": [
+    {
+      "type": "function",
+      "name": "coder_agent"
+    }
+  ],
+  "app/engine/__init__.py": [],
+  "app/engine/evolution_engine.py": [],
+  "app/engine/reviewer_agent.py": [
+    {
+      "type": "function",
+      "name": "reviewer_agent"
+    }
+  ],
+  "app/engine/complexity_analyzer.py": [
+    {
+      "type": "function",
+      "name": "analyze_complexity"
+    }
+  ],
+  "app/engine/diff_engine.py": [
+    {
+      "type": "function",
+      "name": "run_diff"
+    }
+  ],
+  "app/engine/branch_manager.py": [
+    {
+      "type": "function",
+      "name": "create_branch"
+    },
+    {
+      "type": "function",
+      "name": "switch_to_main"
+    },
+    {
+      "type": "function",
+      "name": "merge_branch"
+    }
+  ],
+  "app/engine/auto_pr_creator.py": [
+    {
+      "type": "function",
+      "name": "open_pr"
+    }
+  ],
+  "app/engine/evolution_cycle.py": [
+    {
+      "type": "function",
+      "name": "run_full_cycle"
+    }
+  ],
+  "app/engine/autonomous_agent.py": [
+    {
+      "type": "function",
+      "name": "exec_shell"
+    },
+    {
+      "type": "function",
+      "name": "git_commit"
+    },
+    {
+      "type": "function",
+      "name": "git_create_branch"
+    },
+    {
+      "type": "function",
+      "name": "trigger_workflow"
+    },
+    {
+      "type": "function",
+      "name": "quality_gate"
+    },
+    {
+      "type": "function",
+      "name": "agent_plan"
+    },
+    {
+      "type": "function",
+      "name": "autonomous_agent_loop"
+    }
+  ],
+  "app/engine/bug_predictor.py": [
+    {
+      "type": "function",
+      "name": "detect_bugs"
+    }
+  ],
+  "app/engine/reward_engine.py": [
+    {
+      "type": "function",
+      "name": "calculate_reward"
+    }
+  ],
+  "app/engine/coverage_guard.py": [
+    {
+      "type": "function",
+      "name": "check_coverage"
+    }
+  ],
+  "app/engine/test_generator.py": [
+    {
+      "type": "function",
+      "name": "generate_tests"
+    }
+  ],
+  "app/engine/policy_engine.py": [
+    {
+      "type": "function",
+      "name": "validate_shell_command"
+    }
+  ],
+  "app/engine/evolution_daemon.py": [
+    {
+      "type": "function",
+      "name": "evolution_daemon"
+    }
+  ],
+  "app/engine/orchestrator.py": [
+    {
+      "type": "function",
+      "name": "calculate_reward"
+    },
+    {
+      "type": "function",
+      "name": "orchestrator_loop"
+    }
+  ],
+  "app/engine/meta_orchestrator.py": [
+    {
+      "type": "function",
+      "name": "meta_orchestrator"
+    }
+  ],
+  "app/engine/memory_store.py": [
+    {
+      "type": "function",
+      "name": "load_memory"
+    },
+    {
+      "type": "function",
+      "name": "save_memory"
+    },
+    {
+      "type": "function",
+      "name": "append_memory"
+    }
+  ],
+  "app/engine/refactor_agent.py": [
+    {
+      "type": "function",
+      "name": "refactor_code"
+    }
+  ],
+  "app/engine/git_engine.py": [
+    {
+      "type": "function",
+      "name": "create_iteration_branch"
+    },
+    {
+      "type": "function",
+      "name": "commit_and_push"
+    }
+  ],
+  "app/engine/strategy_agent.py": [
+    {
+      "type": "function",
+      "name": "strategy_agent"
+    }
+  ],
+  "app/engine/planner_agent.py": [
+    {
+      "type": "function",
+      "name": "planner_agent"
+    }
+  ],
+  "app/api/websocket.py": [
+    {
+      "type": "function",
+      "name": "websocket_endpoint"
+    }
+  ],
+  "app/api/server.py": [
+    {
+      "type": "function",
+      "name": "add_latency"
+    },
+    {
+      "type": "function",
+      "name": "health"
+    }
+  ],
+  "app/api/metrics.py": [
+    {
+      "type": "function",
+      "name": "record"
+    },
+    {
+      "type": "function",
+      "name": "average_latency"
+    }
+  ],
+  "app/bot/nlp_parser.py": [
+    {
+      "type": "function",
+      "name": "parse_intent"
+    }
+  ],
+  "app/bot/command_router.py": [
+    {
+      "type": "function",
+      "name": "route_intent"
+    }
+  ],
+  "app/bot/nlp_intent_parser.py": [
+    {
+      "type": "function",
+      "name": "parse_intent"
+    }
+  ],
+  "app/bot/telegram_bot.py": [
+    {
+      "type": "function",
+      "name": "can_call"
+    },
+    {
+      "type": "function",
+      "name": "handle_text"
+    },
+    {
+      "type": "function",
+      "name": "cmd_status"
+    },
+    {
+      "type": "function",
+      "name": "run_bot"
+    }
+  ],
+  "app/bot/commands.py": [
+    {
+      "type": "function",
+      "name": "is_owner"
+    },
+    {
+      "type": "function",
+      "name": "integrate_repo"
+    },
+    {
+      "type": "function",
+      "name": "elapsed"
+    }
+  ],
+  "app/plugins/node_bridge.py": [
+    {
+      "type": "function",
+      "name": "run_node_plugin"
+    }
+  ],
+  "app/tests/test_health.py": []
+}
