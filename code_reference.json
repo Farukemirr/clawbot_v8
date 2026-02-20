@@ -567,6 +567,20 @@
       "name": "planner_agent"
     }
   ],
+  "app/orchestrator/n8n_client.py": [
+    {
+      "type": "function",
+      "name": "health_check"
+    },
+    {
+      "type": "function",
+      "name": "trigger_webhook"
+    },
+    {
+      "type": "function",
+      "name": "list_workflows"
+    }
+  ],
   "app/api/websocket.py": [
     {
       "type": "function",

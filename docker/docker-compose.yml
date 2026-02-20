@@ -1,0 +1,47 @@
+services:
+  postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: n8n
+      POSTGRES_PASSWORD: n8n
+      POSTGRES_DB: n8n
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+  redis:
+    image: redis:7
+
+  n8n:
+    image: n8nio/n8n:latest
+    ports:
+      - "5678:5678"
+    environment:
+      DB_TYPE: postgresdb
+      DB_POSTGRESDB_HOST: postgres
+      DB_POSTGRESDB_DATABASE: n8n
+      DB_POSTGRESDB_USER: n8n
+      DB_POSTGRESDB_PASSWORD: n8n
+      QUEUE_MODE: redis
+      QUEUE_REDIS_HOST: redis
+    depends_on:
+      - postgres
+      - redis
+    volumes:
+      - n8n_data:/home/node/.n8n
+
+  jarvis:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    ports:
+      - "8010:8000"
+    env_file:
+      - ../.env
+    depends_on:
+      - n8n
+    volumes:
+      - ../:/app
+
+volumes:
+  postgres_data:
+  n8n_data:

@@ -9,10 +9,10 @@ from app.core.latency_monitor import start_monitor
 from app.core.code_reference import build_reference_index
 from app.core.rag_indexer import index_project_files
 from app.engine.meta_orchestrator import meta_orchestrator
-
-# ✅ EKLENDİ: Full evolution cycle
 from app.engine.evolution_cycle import run_full_cycle
 
+# 🔥 ÖNEMLİ: Docker uvicorn bunu arıyor
+app = api_app
 
 OLLAMA_URL = "http://localhost:11434"
 
@@ -41,7 +41,6 @@ async def start_api():
     await server.serve()
 
 
-# ✅ EKLENDİ: Saatlik tam evrim döngüsü
 async def background_evolution():
     while True:
         try:
@@ -50,32 +49,21 @@ async def background_evolution():
         except Exception as e:
             print(f"❌ Evolution hatası: {e}")
 
-        await asyncio.sleep(3600)  # 1 saat
+        await asyncio.sleep(3600)
 
 
 async def main():
     print("🚀 JARVIS BOOTING...")
 
-    # LLM kontrol
     check_llm()
-
-    # Index build
     build_reference_index()
     index_project_files()
-
-    # Latency monitor
     start_monitor()
 
-    # API arka planda
     asyncio.create_task(start_api())
-
-    # META ORCHESTRATOR (mevcut evrim)
     asyncio.create_task(meta_orchestrator())
-
-    # ✅ EKLENDİ: Full autonomous evolution
     asyncio.create_task(background_evolution())
 
-    # Telegram bot (bloklayıcı task)
     await run_bot()
 
 

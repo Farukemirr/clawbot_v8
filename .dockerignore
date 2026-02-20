@@ -1,0 +1,5 @@
+venv
+.git
+external_modules
+__pycache__
+*.pyc
